@@ -1,0 +1,167 @@
+/* General App Styling */
+.app-container {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+  width:100vw;
+}
+
+.app-title {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Card Style */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 500px;
+  margin: 0 auto 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Dropdown */
+select {
+  padding: 8px;
+  margin-left: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Input fields */
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Submit Button */
+.submit-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Report Section */
+.result-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.result-card h3 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.result-card ul {
+  padding-left: 20px;
+}
+
+.result-card li {
+  margin: 5px 0;
+}
+/* --- Home Page Only Styling --- */
+
+/* Background for Home Page */
+.app-container.home-page {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+/* Title Animation & Shadow */
+.app-container.home-page .app-title {
+  color: #1b1f3b;
+  margin-bottom: 40px;
+  font-size: 2.8rem;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease-in;
+}
+
+/* Card Style */
+.app-container.home-page .card {
+  background: linear-gradient(145deg, #ffffff, #f0f4ff);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  margin: 0 auto 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.app-container.home-page .card:hover {
+  /* transform: translateY(-10px); */
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Card Header */
+.app-container.home-page .card h3 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  color: #333;
+}
+
+/* Link Buttons */
+.app-container.home-page .card ul li a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: #fff;
+  font-weight: 600;
+  /* transition: all 0.3s; */
+  margin:10px;
+}
+
+.app-container.home-page .card ul li a:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #764ba2, #667eea);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .app-container.home-page .app-title {
+    font-size: 2rem;
+  }
+
+  .app-container.home-page .card {
+    padding: 20px;
+  }
+
+  .app-container.home-page .card ul li a {
+    padding: 10px 15px;
+    font-size: 0.9rem;
+  }
+}
